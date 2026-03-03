@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetQR - Mascota Identificada</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="card">
+  <div class="header">
+    <h2>🐾 PetQR – Mascota identificada</h2>
+  </div>
+
+  <img src="perro.jpg" alt="Foto del perro">
+
+  <div class="content">
+    <h1>🐶 Tito</h1>
+    <p><strong>Fecha de nacimiento:</strong> 09/02/2025</p>
+    <p><strong>Zona:</strong> Belgrano</p>
+    <p><strong>Estado de salud:</strong> saludable / estable</p>
+    <p><strong>Vacunas:</strong> Al día</p>
+    <p><strong>Observaciones:</strong> Muy dócil</p>
+
+    <p>Si encontraste a este perro, por favor comunicate con su familia 🙏</p>
+
+    <a class="btn call" href="tel:+543562528669">📞 3562 52 8669</a>
+    <a class="btn call" href="tel:+543562527317">📞 3562 52 7317</a>
+
+    <button class="btn whatsapp" onclick="enviarUbicacion('543562528669')">💬 WhatsApp 3562 52 8669</button>
+    <button class="btn whatsapp" onclick="enviarUbicacion('543562527317')">💬 WhatsApp 3562 52 7317</button>
+
+  </div>
+
+  <div class="legal">
+    La información fue proporcionada por el dueño de la mascota.<br>
+    PetQR no almacena ni guarda ubicaciones.
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
